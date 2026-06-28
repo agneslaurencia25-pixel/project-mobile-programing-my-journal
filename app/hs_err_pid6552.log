@@ -1,0 +1,263 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 260046848 bytes. Error detail: G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3926), pid=6552, tid=6428
+#
+# JRE version:  (21.0.10) (build )
+# Java VM: OpenJDK 64-Bit Server VM (21.0.10+-14961533-b1163.108, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python312\Scripts\;C:\Python312\;C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-11.0.20.8-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Users\iMixx\AppData\Local\Android\Sdk;C:\Program Files\Java\jdk1.8.0_111\bin;C:\Program Files\Java\jdk-19\bin;C:\Gradle\gradle-7.6\bin;C:\Program Files\MongoDB\Server\4.4\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\iMixx\AppData\Roaming\npm;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Users\iMixx\dev\flutter\bin;C:\Users\iMixx\.config\herd\bin\nvm;C:\Program Files\nodejs;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\ZeroTier\One\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\dotnet\;C:\Program Files\Go\bin;C:\Users\iMixx\.console-ninja\.bin;C:\Users\iMixx\.config\herd\bin;C:\Users\iMixx\.config\herd-lite\bin;C:\Users\iMixx\scoop\shims;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\;C:\Users\iMixx\AppData\Local\Microsoft\WindowsApps;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Users\RISA\AppData\Local\Android\sdk\tools;C:\Users\iMixx\AppData\Lo-Dorg.gradle.internal.worker.tmpdir=C:\Users\iMixx\AndroidStudioProjects\MyJournal\app\build\tmp\testDebugUnitTest\work --add-opens=java.base/java.io=ALL-UNNAMED -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 3'
+
+Host: AMD Ryzen 3 PRO 4350G with Radeon Graphics, 8 cores, 15G,  Windows 11 , 64 bit Build 26100 (10.0.26100.8328)
+Time: Thu May 14 13:34:43 2026 SE Asia Standard Time elapsed time: 2.048551 seconds (0d 0h 0m 2s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000246f675dac0):  JavaThread "Unknown thread" [_thread_in_vm, id=6428, stack(0x000000fb1aa00000,0x000000fb1ab00000) (1024K)]
+
+Stack: [0x000000fb1aa00000,0x000000fb1ab00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x6d78a9]
+V  [jvm.dll+0x8665b3]
+V  [jvm.dll+0x868bde]
+V  [jvm.dll+0x8692c3]
+V  [jvm.dll+0x280ee6]
+V  [jvm.dll+0x6d4165]
+V  [jvm.dll+0x6c77fa]
+V  [jvm.dll+0x358f4b]
+V  [jvm.dll+0x360bc6]
+V  [jvm.dll+0x3b2ea6]
+V  [jvm.dll+0x3b3178]
+V  [jvm.dll+0x32b65c]
+V  [jvm.dll+0x32c34b]
+V  [jvm.dll+0x82f449]
+V  [jvm.dll+0x3c0078]
+V  [jvm.dll+0x8185e8]
+V  [jvm.dll+0x45449e]
+V  [jvm.dll+0x455c01]
+C  [jli.dll+0x52ab]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e957]
+C  [ntdll.dll+0x427c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ff92d3bb9c8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+  0x00000246f8ae1c70 WorkerThread "GC Thread#0"                     [id=17880, stack(0x000000fb1ab00000,0x000000fb1ac00000) (1024K)]
+  0x00000246f8ae6c60 ConcurrentGCThread "G1 Main Marker"            [id=19180, stack(0x000000fb1ac00000,0x000000fb1ad00000) (1024K)]
+  0x00000246f8ae7770 WorkerThread "G1 Conc#0"                       [id=19748, stack(0x000000fb1ad00000,0x000000fb1ae00000) (1024K)]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff92cbae637]
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00007ff92d4287d0] Heap_lock - owner thread: 0x00000246f675dac0
+
+Heap address: 0x00000000e0000000, size: 512 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 5 size 8 Array Of Cards #cards 12 size 40 Howl #buckets 4 coarsen threshold 1843 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 2048
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x00000000e0000000, 0x0000000100000000)
+  region size 1024K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 0K, committed 0K, reserved 0K
+  class space    used 0K, committed 0K, reserved 0K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, TAMS=top-at-mark-start, PB=parsable bottom
+
+Card table byte_map: [0x00000246fc040000,0x00000246fc140000] _byte_map_base: 0x00000246fb940000
+
+Marking Bits: (CMBitMap*) 0x00000246f8ae2380
+ Bits: [0x00000246fc140000, 0x00000246fc940000)
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.026 Loaded shared library C:\Program Files\Android\Android Studio\jbr\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7f5df0000 - 0x00007ff7f5dfa000 	C:\Program Files\Android\Android Studio\jbr\bin\java.exe
+0x00007ffa0c520000 - 0x00007ffa0c787000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffa0a2a0000 - 0x00007ffa0a369000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffa08f80000 - 0x00007ffa09377000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffa0a090000 - 0x00007ffa0a1db000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ff9f0af0000 - 0x00007ff9f0b08000 	C:\Program Files\Android\Android Studio\jbr\bin\jli.dll
+0x00007ffa0b630000 - 0x00007ffa0b7f6000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffa08f50000 - 0x00007ffa08f77000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff9fe670000 - 0x00007ff9fe68b000 	C:\Program Files\Android\Android Studio\jbr\bin\VCRUNTIME140.dll
+0x00007ffa0a940000 - 0x00007ffa0a96b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffa09d70000 - 0x00007ffa09e9c000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffa09fe0000 - 0x00007ffa0a083000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff9f8d60000 - 0x00007ff9f8ff2000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8328_none_3e08182ce334b678\COMCTL32.dll
+0x00007ffa0a750000 - 0x00007ffa0a7f9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffa0a700000 - 0x00007ffa0a732000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffa03710000 - 0x00007ffa0371c000 	C:\Program Files\Android\Android Studio\jbr\bin\vcruntime140_1.dll
+0x00007ff9db970000 - 0x00007ff9db9fd000 	C:\Program Files\Android\Android Studio\jbr\bin\msvcp140.dll
+0x00007ff92c870000 - 0x00007ff92d506000 	C:\Program Files\Android\Android Studio\jbr\bin\server\jvm.dll
+0x00007ffa0b1d0000 - 0x00007ffa0b286000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffa0b500000 - 0x00007ffa0b5a7000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffa0a820000 - 0x00007ffa0a938000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffa0b290000 - 0x00007ffa0b310000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffa08db0000 - 0x00007ffa08e0e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffa02360000 - 0x00007ffa02396000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffa023a0000 - 0x00007ffa023ab000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffa08d90000 - 0x00007ffa08da4000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffa07ca0000 - 0x00007ffa07cbb000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ff9fc260000 - 0x00007ff9fc26a000 	C:\Program Files\Android\Android Studio\jbr\bin\jimage.dll
+0x00007ffa06b80000 - 0x00007ffa06dc2000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffa0c150000 - 0x00007ffa0c4d3000 	C:\WINDOWS\System32\combase.dll
+0x00007ffa0b320000 - 0x00007ffa0b3f9000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ff9f7180000 - 0x00007ff9f71bb000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffa09f30000 - 0x00007ffa09fd8000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff9fc240000 - 0x00007ff9fc260000 	C:\Program Files\Android\Android Studio\jbr\bin\java.dll
+
+JVMTI agents: none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8328_none_3e08182ce334b678;C:\Program Files\Android\Android Studio\jbr\bin\server
+
+VM Arguments:
+jvm_args: -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python312\Scripts\;C:\Python312\;C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-11.0.20.8-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Users\iMixx\AppData\Local\Android\Sdk;C:\Program Files\Java\jdk1.8.0_111\bin;C:\Program Files\Java\jdk-19\bin;C:\Gradle\gradle-7.6\bin;C:\Program Files\MongoDB\Server\4.4\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\iMixx\AppData\Roaming\npm;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Users\iMixx\dev\flutter\bin;C:\Users\iMixx\.config\herd\bin\nvm;C:\Program Files\nodejs;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\ZeroTier\One\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\dotnet\;C:\Program Files\Go\bin;C:\Users\iMixx\.console-ninja\.bin;C:\Users\iMixx\.config\herd\bin;C:\Users\iMixx\.config\herd-lite\bin;C:\Users\iMixx\scoop\shims;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\;C:\Users\iMixx\AppData\Local\Microsoft\WindowsApps;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Users\RISA\AppData\Local\Android\sdk\tools;C:\Users\iMixx\AppData\Lo-Dorg.gradle.internal.worker.tmpdir=C:\Users\iMixx\AndroidStudioProjects\MyJournal\app\build\tmp\testDebugUnitTest\work --add-opens=java.base/java.io=ALL-UNNAMED -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -ea 
+java_command: worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 3'
+java_class_path (initial): C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\workerMain\\gradle-worker.jar;C:\\Users\\iMixx\\AndroidStudioProjects\\MyJournal\\app\\build\\intermediates\\javac\\debugUnitTest\\compileDebugUnitTestJavaWithJavac\\classes;C:\\Users\\iMixx\\AndroidStudioProjects\\MyJournal\\app\\build\\intermediates\\runtime_app_classes_jar\\debug\\bundleDebugClassesToRuntimeJar\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\junit\\junit\\4.13.2\\8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12\\junit-4.13.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\75fc9803f70ffa5147d9ac7ac66862da\\transformed\\navigation-common-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b2d2bae214058d35588fdb09c96bbf35\\transformed\\navigation-common-ktx-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\be90f705d135dda62907e6eb0cb9086b\\transformed\\navigation-runtime-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c468adfb498ab42d0a43d29f94a670c9\\transformed\\navigation-ui-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bfec7f46dda8b19eeb9b9608d5ae866c\\transformed\\navigation-runtime-ktx-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\7484a9c7144504c6e90939cf5cfb317e\\transformed\\navigation-ui-ktx-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ac82349eaba23cdee443b80988bb7958\\transformed\\navigation-fragment-ktx-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\8b0e344883b09999e084c4324ead2aef\\transformed\\navigation-fragment-2.7.7-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\3fdf4b7885e59757364adbf933d3a91a\\transformed\\material-1.10.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\35c779afe46a89b975f7dee10cabc034\\transformed\\constraintlayout-2.1.4-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4e3ddb86f8631937effd78dc69189c94\\transformed\\appcompat-resources-1.6.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\059a563ccbee0ac1f3500e2242654d92\\transformed\\appcompat-1.6.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\a75886ef9c5330c13ab7ff84cdd357a6\\transformed\\viewpager2-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d3b1e3367bb15034a68393c2fb1eb71d\\transformed\\glide-4.16.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ae5607f161de73381bcb3c6cc2dfce81\\transformed\\firebase-auth-24.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\627c676d1f0cb08ccf773e8497ec6856\\transformed\\credentials-1.2.0-rc01-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\3d88562cbda2795f586c74f6013f8202\\transformed\\credentials-play-services-auth-1.2.0-rc01-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\cf9239f91282f00c4893db7084fa76b1\\transformed\\play-services-auth-21.1.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ff6ec41459fe2b6417b3c09776c3acc7\\transformed\\firebase-firestore-26.3.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\af35192e3e3474eb4e4ff07d1318c51e\\transformed\\play-services-auth-api-phone-18.0.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\308b0dbbe5ff736128851204e21f95a0\\transformed\\play-services-auth-base-18.0.10-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b0390f1bacd30a0520355ae72ccbd63d\\transformed\\recaptcha-18.6.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\824d6f537ba8725a14bb0bae9d8a93c9\\transformed\\integrity-1.3.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\0d7f0207adbadf029f1d9ec8108ab6c8\\transformed\\firebase-auth-interop-20.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\9cd7697a0c3fecb5626c36b0f244e9fa\\transformed\\firebase-common-22.0.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\37f11bd712a4ad5b1872d49eeda17791\\transformed\\firebase-appcheck-interop-17.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ef609a57308c58272d049047273b0c7e\\transformed\\firebase-database-collection-18.0.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\30a41504e225eecddf16f4f2af5d55fd\\transformed\\play-services-fido-20.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b4e7967419a0ec3bce3e6a454317fde4\\transformed\\play-services-base-18.9.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.datastore\\datastore-preferences-external-protobuf\\1.1.7\\ddd0a2d64e3c928359c993d1291e535d5d7fc9a3\\datastore-preferences-external-protobuf-1.1.7.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.datastore\\datastore-core-okio-jvm\\1.1.7\\ce08f132812044a9778547b299fd812e34dbd602\\datastore-core-okio-jvm-1.1.7.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\da047a34459ff645b5b423de13de7282\\transformed\\datastore-core-release-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.datastore\\datastore-preferences-proto\\1.1.7\\6d7430ed8d2b5f2b8675dad8d196ba5dd710921b\\datastore-preferences-proto-1.1.7.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e4bd4ad56200341aed685c5152ad0f94\\transformed\\datastore-preferences-core-release-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\81626ca6cc0dc9c5be0613d2da252a76\\transformed\\datastore-release-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\425bef5bbf3eac29936f7a617e21aa03\\transformed\\datastore-preferences-release-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\0f58d93dce91d1de1b04dea1b497bc30\\transformed\\activity-1.8.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\dea3a44e43c89e9cc224dc9acf448081\\transformed\\savedstate-ktx-1.2.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\0e97bad68ca43e66c176b52412ab05d6\\transformed\\savedstate-1.2.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\18ba0619cf89bd261160b427dffbf6b6\\transformed\\dynamicanimation-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\95e9f08c2b93205253b5b230c5ad0baa\\transformed\\legacy-support-core-utils-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e9405185f7024e7800f5b15281878af5\\transformed\\loader-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bd89fc061ff1487c0bab2761a6dd7804\\transformed\\emoji2-views-helper-1.2.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\10ba503bda80e534267d4a0ca5d3c1d4\\transformed\\emoji2-1.2.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b125f6f12e8633035dfa84fa6a678e86\\transformed\\lifecycle-viewmodel-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\9a7afe0db7f7ff20e594a8e078031619\\transformed\\lifecycle-process-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\5bb83c5d8331890211fe1447fe2e6910\\transformed\\lifecycle-livedata-core-ktx-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\8b6a4b5e5a8d8c2815f38f0b599559fa\\transformed\\lifecycle-livedata-core-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.lifecycle\\lifecycle-common\\2.6.2\\10f354fdb64868baecd67128560c5a0d6312c495\\lifecycle-common-2.6.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\1532179e6fecdc5bbcbd5d90b29254ba\\transformed\\lifecycle-viewmodel-savedstate-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c19527ee7ba5f61e086864c020dacc63\\transformed\\core-ktx-1.9.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bb450fea4305a32408ad6b19fb1bc1b8\\transformed\\drawerlayout-1.1.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\508b5953f18e8d75f9b73967b3d7b6b3\\transformed\\coordinatorlayout-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\6ca11bd61bdbdd128b25a01abbe507be\\transformed\\vectordrawable-animated-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d9a03adedff848bb9838c82ffa8d6730\\transformed\\vectordrawable-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d40cd45d17dbaa0f0ade25791bc630a2\\transformed\\recyclerview-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\dfa9d1b6f2cb95ca6a41cdc3d0943e0a\\transformed\\slidingpanelayout-1.2.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\8beb795fcaffb25a9c57666a8f010059\\transformed\\viewpager-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\37cf25d244dceed3a64b6904e66ab5a3\\transformed\\customview-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\51d5d50783088d4068a92ea96e878463\\transformed\\browser-1.4.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\2123557736433ce79d2b1c6d03679cb6\\transformed\\transition-1.4.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\a8d245982af8264c0b646211ed9d2830\\transformed\\window-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4599d0af1d99ef73bc704dc1c59a5f3f\\transformed\\core-1.9.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bf5bba1f6c39b1f379848ace999cffae\\transformed\\lifecycle-runtime-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\87256b1012c860774b394d2afcd164aa\\transformed\\lifecycle-viewmodel-ktx-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\29bcb841f7b6124e8747e765da1c2468\\transformed\\lifecycle-runtime-ktx-2.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlinx\\kotlinx-coroutines-android\\1.9.0\\6cf3b8df5a2ce8c6b0dffe55657a827c405ee2fe\\kotlinx-coroutines-android-1.9.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlinx\\kotlinx-coroutines-core-jvm\\1.9.0\\9beade4c1c1569e4f36cbd2c37e02e3e41502601\\kotlinx-coroutines-core-jvm-1.9.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlinx\\kotlinx-coroutines-play-services\\1.9.0\\9d715295c29dddf8c381565c513fb2d9923f9f41\\kotlinx-coroutines-play-services-1.9.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\6d4d2395152b84ad26f80750875e2565\\transformed\\play-services-tasks-18.4.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\503030d52424444dd7f41d435203348a\\transformed\\play-services-basement-18.9.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b5c793a9e901275d3b74a6cb1dbf198e\\transformed\\fragment-1.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\220179f2dab189c5d66f1937e9d9878c\\transformed\\fragment-ktx-1.6.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\98d360c2647d42b7e4c5e77cd4ebc16a\\transformed\\activity-ktx-1.8.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.collection\\collection-ktx\\1.1.0\\f807b2f366f7b75142a67d2f3c10031065b5168\\collection-ktx-1.1.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ed364f8e749f5aace4927f098b433b85\\transformed\\annotation-experimental-1.3.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c343169aa8ba6b4d387d9e7f9b31a796\\transformed\\googleid-1.1.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-okhttp\\1.62.2\\2d8b802e7fe17c1577527195fd53a2e7355b3541\\grpc-okhttp-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.squareup.okio\\okio-jvm\\3.4.0\\4e8bd78a52ab935ce383d0092646922154295e54\\okio-jvm-3.4.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib-jdk8\\1.8.22\\b25c86d47d6b962b9cf0f8c3f320c8a10eea3dd1\\kotlin-stdlib-jdk8-1.8.22.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib-jdk7\\1.8.22\\4dabb8248310d833bb6a8b516024a91fd3d275c\\kotlin-stdlib-jdk7-1.8.22.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-parcelize-runtime\\1.9.22\\de4a21d6560cadd035c69ba3af3ad1afecc95299\\kotlin-parcelize-runtime-1.9.22.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b3031b034647dfb97101d79a8ecc67d4\\transformed\\cursoradapter-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.resourceinspection\\resourceinspection-annotation\\1.0.1\\8c21f8ff5d96d5d52c948707f7e4d6ca6773feef\\resourceinspection-annotation-1.0.1.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c766cf22a1b7952cc16e66eefdf0497a\\transformed\\cardview-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\413694e9d61fe39b48114d99d7e41449\\transformed\\versionedparcelable-1.1.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.collection\\collection\\1.1.0\\1f27220b47669781457de0d600849a5de0e89909\\collection-1.1.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\fee294153f2e72a1aa5723040ccbf9b8\\transformed\\gifdecoder-4.16.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\8ab9d862973e452c74c845d30db282df\\transformed\\exifinterface-1.3.6-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\257b95e58d4880d9395a8f57af45c626\\transformed\\profileinstaller-1.3.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\fc127adf1362689874e5fc59a35983c2\\transformed\\startup-runtime-1.1.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\0bdd2265d01d6bd9ebc053a8e6fe1c3a\\transformed\\tracing-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\97ec92f72a68352cecdee8dfbf30f92b\\transformed\\localbroadcastmanager-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f3bb66bb11e6ea715813a4cfaac66ee0\\transformed\\firebase-components-19.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\07b85a86800ea7db5525096b08833a82\\transformed\\interpolator-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.concurrent\\concurrent-futures\\1.1.0\\50b7fb98350d5f42a4e49704b03278542293ba48\\concurrent-futures-1.1.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\86bcdd72fb5da5aceeefc1c207528b20\\transformed\\documentfile-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c53f9b53114eac9fdc236c221f77b82d\\transformed\\print-1.0.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e51e6df467ea9ad146953700de7d61f0\\transformed\\core-runtime-2.2.0-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.arch.core\\core-common\\2.2.0\\5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3\\core-common-2.2.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.annotation\\annotation-jvm\\1.7.0\\920472d40adcdef5e18708976b3e314f9a636fcd\\annotation-jvm-1.7.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-android-extensions-runtime\\1.9.22\\ee3bc0c3b55cb516ac92d6a093e1b939166b86a2\\kotlin-android-extensions-runtime-1.9.22.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-stdlib\\2.2.10\\30de6faa127a4a012db8e71bf1b9c0a99b1402b2\\kotlin-stdlib-2.2.10.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.hamcrest\\hamcrest-core\\1.3\\42a25dc3219429f0e5d060061f71acb49bf010a0\\hamcrest-core-1.3.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains\\annotations\\23.0.0\\8cc20c07506ec18e0834947b84a864bfc094484e\\annotations-23.0.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\androidx.constraintlayout\\constraintlayout-core\\1.0.4\\29cdbe03ded6b0980f63fa5da2579a430e911c40\\constraintlayout-core-1.0.4.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-stub\\1.62.2\\fc1e85697502d96d6c912e8dd2a56f46f1aba050\\grpc-stub-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\450aa49cdd674a917bece7cc18e792a3\\transformed\\grpc-android-1.62.2-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-protobuf-lite\\1.62.2\\9d807d2a0e34bd7284a5336186f57cf241090920\\grpc-protobuf-lite-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-util\\1.62.2\\98c4138f09fb57c3ad6cbeffb31ed73e302038f7\\grpc-util-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-core\\1.62.2\\5808049a5e33eba6f248a68d58e75399a68f2784\\grpc-core-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-context\\1.62.2\\69e86c35140b3b1718d65635bb54ccecc4c12f14\\grpc-context-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.grpc\\grpc-api\\1.62.2\\a93b6ee3761d48edd9a9279f20a58be1a245ad01\\grpc-api-1.62.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\32.1.3-android\\ea090dd85ca2fa12d42d054369df888665230dd7\\guava-32.1.3-android.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.errorprone\\error_prone_annotations\\2.26.0\\c513866fd91bb46587500440a80fa943e95d12d9\\error_prone_annotations-2.26.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.github.bumptech.glide\\disklrucache\\4.16.0\\411aa175d50d10b37c7a1a04d21a4e7145249557\\disklrucache-4.16.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.github.bumptech.glide\\annotations\\4.16.0\\90730f6498299d207aa0878124ab7585969808f0\\annotations-4.16.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.firebase\\firebase-annotations\\17.0.0\\fd04a6accd970e0fcf9baf2424abe2926e00d0e2\\firebase-annotations-17.0.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e693e459d3cc122da92e4bc66fb3bd93\\transformed\\protolite-well-known-types-18.0.1-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.re2j\\re2j\\1.6\\a13e879fd7971738d06020fefeb108cc14e14169\\re2j-1.6.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\b421526c5f297295adef1c886e5246c39d4ac629\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\56661bd393bde70d0c973b0cc53e9e6a\\transformed\\core-common-2.0.3-runtime.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\javax.inject\\javax.inject\\1\\6975da39a7040257bd51d21a231b76c915872d38\\javax.inject-1.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.protobuf\\protobuf-javalite\\3.25.5\\272641fe157ed7c4a22f8d4c347bcd7f6eac8887\\protobuf-javalite-3.25.5.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\io.perfmark\\perfmark-api\\0.26.0\\ef65452adaf20bf7d12ef55913aba24037b82738\\perfmark-api-0.26.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.code.findbugs\\jsr305\\3.0.2\\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\\jsr305-3.0.2.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.code.gson\\gson\\2.10.1\\b3add478d4382b78ea20b1671390a858002feb6c\\gson-2.10.1.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.android\\annotations\\4.1.1.4\\a1678ba907bf92691d879fef34e1a187038f9259\\annotations-4.1.1.4.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.codehaus.mojo\\animal-sniffer-annotations\\1.23\\3c0daebd5f0e1ce72cc50c818321ac957aeb5d70\\animal-sniffer-annotations-1.23.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\com.google.guava\\failureaccess\\1.0.1\\1dcf1de382a0bf95a3d8b0849546c88bac1292c9\\failureaccess-1.0.1.jar;C:\\Users\\iMixx\\.gradle\\caches\\modules-2\\files-2.1\\org.checkerframework\\checker-qual\\3.37.0\\ba74746d38026581c12166e164bb3c15e90cc4ea\\checker-qual-3.37.0.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\6f1ca3e0af305700382653934855efe3\\transformed\\navigation-common-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\5938bcc50aaf1b5a5aaedb19151a5a49\\transformed\\navigation-common-ktx-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\cbc062fe6b02f51dc77c0e50f9346c48\\transformed\\navigation-runtime-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bda66649bb884764ea737992119f31f6\\transformed\\navigation-ui-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\188ba85348f2adee1c3b8500bb914519\\transformed\\navigation-runtime-ktx-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\6fdc8ee494d44779afc20d0aa4cffb76\\transformed\\navigation-ui-ktx-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\85a808c937592823334bc9832a0f01e5\\transformed\\navigation-fragment-ktx-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\101c72f1ca7d795d27876a3842ce436e\\transformed\\navigation-fragment-2.7.7\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\0aab2aee27b62c2580c261560ba61817\\transformed\\material-1.10.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c203b8a0ba8b26a5258e100848ec0420\\transformed\\constraintlayout-2.1.4\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\2e9950a79895c75f2021efe93c744357\\transformed\\appcompat-resources-1.6.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\a5ec26227fee25f1bf002ec60b00496a\\transformed\\appcompat-1.6.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4acf298e86afab8344e42c8ed6334ffa\\transformed\\viewpager2-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e9d6119c209c4c60132936586408a1b4\\transformed\\glide-4.16.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\59a0fd9599fef89da2d85db9ea88d6cd\\transformed\\firebase-auth-24.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\eadf997660f5dfb117d92a442088acf8\\transformed\\credentials-1.2.0-rc01\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\301f83903afcb8a8546ba3aa65a2af87\\transformed\\credentials-play-services-auth-1.2.0-rc01\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\68614b6130da03747fb6e1a43e06a961\\transformed\\play-services-auth-21.1.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c7d7c9be3c89a4d809dbdc35726696d6\\transformed\\firebase-firestore-26.3.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4317da06ad50571ebe23e42f1995e6c2\\transformed\\play-services-auth-api-phone-18.0.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b372cf9be35e8591f37c838a1cc6267f\\transformed\\play-services-auth-base-18.0.10\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ca04f24abcad83ac0a1421cd33bc3038\\transformed\\recaptcha-18.6.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c13917918fb883e9aff11c0304aa815d\\transformed\\integrity-1.3.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\67b4a8ed1fb2fb158ec84936386d35b9\\transformed\\firebase-auth-interop-20.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\57216ed955bcbd6e4adf6e589bde870f\\transformed\\firebase-common-22.0.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f9c3e31bc7067dd3cc375bd295735310\\transformed\\firebase-appcheck-interop-17.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\07d04be5dbeef9bb9208630d01aa7ce8\\transformed\\firebase-database-collection-18.0.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\2e5c982adcac149c1ad8c8af416ea098\\transformed\\play-services-fido-20.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\9fcdfc6d9580ce0f0abea721f8c0f191\\transformed\\play-services-base-18.9.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ce1fbdea8a4b5d936bf38e288c202b2d\\transformed\\datastore-core-release\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\1606353150497ee260cec89d7806e312\\transformed\\datastore-preferences-core-release\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\352e23e100937cff37e830c77e6e6271\\transformed\\datastore-release\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4d28d0fd680a08531b0f8ca5a5abc330\\transformed\\datastore-preferences-release\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\63b552e87263c4ded46a41dd8ee228a2\\transformed\\activity-1.8.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\2160b208dc75c7a081c4fbd2feac9dba\\transformed\\savedstate-ktx-1.2.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\243b41a4accb05c85a0ca358ba43bedb\\transformed\\savedstate-1.2.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\6aa30a1e197f5c22ed1eaa1e8bedbf50\\transformed\\dynamicanimation-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\da6ea40c8b5e78fd05986bbcd5974f20\\transformed\\legacy-support-core-utils-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4c29bb377371e80c59adb8b42409e89d\\transformed\\loader-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\7a1ce10179b66207d7d459a2dca8ca30\\transformed\\emoji2-views-helper-1.2.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f0bfd1c763c18fe08f06fe8ab24f6d6b\\transformed\\emoji2-1.2.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f0bfd1c763c18fe08f06fe8ab24f6d6b\\transformed\\emoji2-1.2.0\\jars\\libs\\repackaged.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e28154da5fb3d41b411ec64b7aa2e8f3\\transformed\\lifecycle-viewmodel-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\df60615855d0d8121bae4b19fb0a544e\\transformed\\lifecycle-process-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\7ae441f60bb9c7966c33740cba88e3d4\\transformed\\lifecycle-livedata-core-ktx-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\7bb63931482ea185bc7b8b873bf948fd\\transformed\\lifecycle-livedata-core-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\cd7ba47b8dfeeb19707b66d0b636bccc\\transformed\\lifecycle-viewmodel-savedstate-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f5db19979a79becbc4f83663b59ef9c8\\transformed\\core-ktx-1.9.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\97f3ef5f9a4600ffebcb759292ba9c1f\\transformed\\drawerlayout-1.1.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\3861237c60ba915367ad118c43182aab\\transformed\\coordinatorlayout-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\426b4c154dab0cb77b6d436b6d02e32a\\transformed\\vectordrawable-animated-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\8e7f9d2840449bdbf15530d44760fa2a\\transformed\\vectordrawable-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bbe5a33aef4b504d5418db7931d9bf31\\transformed\\recyclerview-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bcdd006de80af5113126f7fbd4ab48c2\\transformed\\slidingpanelayout-1.2.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\99a44fbf1e602f833e813e1946b1307b\\transformed\\viewpager-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\34edbcb352df3a329be32165e6f83fb9\\transformed\\customview-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\56149eddd8b637c555c7376349f556f1\\transformed\\browser-1.4.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\1791ad99093cc7dd7a4961ebe3b6692e\\transformed\\transition-1.4.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\e74b95e1423dde783d4fdcfeb6ecc1c5\\transformed\\window-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\57620e3a5b65c6d29b914a82598afb11\\transformed\\core-1.9.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\a596ba27c41b4f5acf8694b5820ff319\\transformed\\lifecycle-runtime-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\f6778bd207f85c6eb024b5fa94c653f5\\transformed\\lifecycle-viewmodel-ktx-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\036417ec03592b3017929e5262ff31fc\\transformed\\lifecycle-runtime-ktx-2.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d1da8bbfbf873878c434c6f550ec13b1\\transformed\\play-services-tasks-18.4.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\2b2fcdf52d90e804a2d489ed267154ad\\transformed\\play-services-basement-18.9.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\52d8b36fcd82297339bbdff35f4eb3b1\\transformed\\fragment-1.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d2f884fe0edbdb0f22451bfaba977f20\\transformed\\fragment-ktx-1.6.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\5e75d50bb26bf9142936754fd91d7e0d\\transformed\\activity-ktx-1.8.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\68ba9a8f6ec25b1919cfa52ff89359e6\\transformed\\annotation-experimental-1.3.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\bd7245920faea8f5bd627eebbcb01418\\transformed\\googleid-1.1.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\407fe1ad204eec86bb1a35dd48a1a391\\transformed\\cursoradapter-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\ae6bd967d4350ae0f38e29eb61836b5f\\transformed\\cardview-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\4080baad5edba86ca3802415592f3eaa\\transformed\\versionedparcelable-1.1.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\61a3df871fedadccb0718e7e4d8f3101\\transformed\\gifdecoder-4.16.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\a623d7e23f801666438a17a04b9ff698\\transformed\\exifinterface-1.3.6\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\67b2d452207382ab6a72391548cde64c\\transformed\\profileinstaller-1.3.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\5a3e5599afb5a8f32704d285494c3280\\transformed\\startup-runtime-1.1.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\cce55070098c29c5ab399048b6ec1ca9\\transformed\\tracing-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\cb39605bab11984d6833e8ce5b42314b\\transformed\\localbroadcastmanager-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\68bedcd3b1bd0f91ddc3a9946fca2662\\transformed\\firebase-components-19.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\c2a6f3e2274ba589ee36c722fed2c74b\\transformed\\interpolator-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\3684d9a5a3af0adc606b012c49284295\\transformed\\documentfile-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\902c7c3fca60d814e44b5a6a6a09cf34\\transformed\\print-1.0.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\76d632c701e2372ff6eaa1e69b787b69\\transformed\\core-runtime-2.2.0\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d1c5aa2de5f03e69b95003ac830bbe28\\transformed\\grpc-android-1.62.2\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\b88b33b956f53b8da89a99245a733c85\\transformed\\protolite-well-known-types-18.0.1\\jars\\classes.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\d86b5358865bdec389a4c1061dfd7fd5\\transformed\\core-common-2.0.3\\jars\\classes.jar;C:\\Users\\iMixx\\AndroidStudioProjects\\MyJournal\\app\\build\\intermediates\\compile_and_runtime_r_class_jar\\debug\\processDebugResources\\R.jar;C:\\Users\\iMixx\\.gradle\\caches\\9.4.1\\transforms\\54ae242afb9b61f699d3deb30142645c\\transformed\\android.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 260046848                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 536870912                                 {product} {command line}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 536870912                              {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+JAVA_HOME=C:\Program Files\Microsoft\jdk-11.0.20.8-hotspot\
+PATH=C:\Python312\Scripts\;C:\Python312\;C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-11.0.20.8-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Users\iMixx\AppData\Local\Android\Sdk;C:\Program Files\Java\jdk1.8.0_111\bin;C:\Program Files\Java\jdk-19\bin;C:\Gradle\gradle-7.6\bin;C:\Program Files\MongoDB\Server\4.4\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\iMixx\AppData\Roaming\npm;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Users\iMixx\dev\flutter\bin;C:\Users\iMixx\.config\herd\bin\nvm;C:\Program Files\nodejs;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\ZeroTier\One\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\dotnet\;C:\Program Files\Go\bin;C:\Users\iMixx\.console-ninja\.bin;C:\Users\iMixx\.config\herd\bin;C:\Users\iMixx\.config\herd-lite\bin;C:\Users\iMixx\scoop\shims;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python39\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\iMixx\AppData\Local\Programs\Python\Python311\;C:\Users\iMixx\AppData\Local\Microsoft\WindowsApps;C:\Users\iMixx\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\Eclipse Adoptium\jdk-11.0.17.8-hotspot\bin;C:\Users\RISA\AppData\Local\Android\sdk\tools;C:\Users\iMixx\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\iMixx\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;D:\Program File\IntelliJ IDEA 2023.3.2\bin;;C:\Users\iMixx\go\bin;C:\Program Files\Java\jdk-19\bin;C:\xampp\mysql\bin;C:\Users\iMixx\AppData\Local\Microsoft\WindowsApps;C:\Users\iMixx\OneDrive\Desktop\cnn_api_v3\myenv\Scripts;C:\Users\iMixx\.dotnet\tools;C:\Users\iMixx\go\bin;C:\Users\iMixx\AppData\Local\Programs\cursor\resources\app\bin
+USERNAME=iMixx
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD
+TMP=C:\Users\iMixx\AppData\Local\Temp
+TEMP=C:\Users\iMixx\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+JNI global refs:
+JNI global refs: 0, weak refs: 0
+
+JNI global refs memory usage: 0, weak refs: 0
+
+Process memory usage:
+Resident Set Size: 13056K (0% of 16138028K total physical memory with 2018472K free physical memory)
+
+OOME stack traces (most recent first):
+Classloader memory used:
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.8328)
+OS uptime: 0 days 4:29 hours
+Hyper-V role detected
+
+CPU: total 8 (initial active 8) (8 cores per cpu, 2 threads per core) family 23 model 96 stepping 1 microcode 0x8600106, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4a, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, hv, rdtscp, rdpid, f16c
+Processor Information for the first 8 processors :
+  Max Mhz: 3801, Current Mhz: 3801, Mhz Limit: 3801
+
+Memory: 4k page, system-wide physical 15759M (1971M free)
+TotalPageFile size 21903M (AvailPageFile size 238M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 59M, peak: 307M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.10+-14961533-b1163.108) for windows-amd64 JRE (21.0.10+-14961533-b1163.108), built on 2026-03-02T19:58:50Z by "builder" with MS VC++ 16.10 / 16.11 (VS2019)
+
+END.

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light Mode Color Palette -->
+    <color name="primary">#A8C3A0</color>
+    <color name="secondary">#DCE8D8</color>
+    <color name="background">#FAF8F2</color>
+    <color name="surface">#EEF3EA</color>
+    <color name="surface_elevated">#DCE8D8</color>
+    <color name="text_primary">#2F3A30</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="border">#DCE8D8</color>
+    <color name="divider">#DCE8D8</color>
+    <color name="success">#8FCB8C</color>
+    <color name="warning">#DDB66F</color>
+    <color name="error">#D98F8F</color>
+
+    <!-- Legacy colors for compatibility -->
+    <color name="primary_light">#A8C3A0</color>
+    <color name="primary_dark">#8FA689</color>
+    <color name="secondary_light">#DCE8D8</color>
+    <color name="secondary_dark">#C8D8C5</color>
+    <color name="background_light">#FAF8F2</color>
+    <color name="text_dark">#2F3A30</color>
+    <color name="text_medium">#666666</color>
+    <color name="text_light">#999999</color>
+
+    <!-- Emotion Colors -->
+    <color name="happy_yellow">#FFD700</color>
+    <color name="sad_brown">#8B4513</color>
+    <color name="calm_green">#6B8E23</color>
+    <color name="anxious_grey">#A9A9A9</color>
+
+    <!-- UI Elements -->
+    <color name="card_background">#EEF3EA</color>
+    <color name="button_background">#A8C3A0</color>
+    <color name="date_selected_background">#A8C3A0</color>
+    <color name="date_text_color">#2F3A30</color>
+    <color name="nav_icon_active">#2F3A30</color>
+    <color name="nav_icon_inactive">#999999</color>
+</resources>
